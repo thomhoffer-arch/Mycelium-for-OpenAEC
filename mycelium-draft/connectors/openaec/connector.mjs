@@ -9,9 +9,7 @@
 // only over open formats / separate processes, never by linking its code (no LGPL entanglement).
 //
 // Join key: ifcGuid (OpenAEC/IFC is IFC-GUID native).
-import { stamp, SPINE_VERSION } from '../../lib/spine-adapter.mjs';
-import { checkConformance } from '../../conformance/validate.mjs';
-import { append } from '../../lib/provenance.mjs';
+import { stamp, SPINE_VERSION, checkConformance, append } from 'mycelium-sdk';
 
 const SOURCE = 'openaec';
 const LEDGER = process.env.MYC_LEDGER || './openaec.provenance.jsonl';

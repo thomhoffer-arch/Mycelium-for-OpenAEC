@@ -8,5 +8,6 @@
   "scripts": {
     "start": "node mycelium-draft/connectors/openaec/connector.mjs",
     "test": "node --experimental-vm-modules node_modules/.bin/jest"
-  }
+  },
+  "dependencies": { "mycelium-sdk": "^0.1.0" }
 }
