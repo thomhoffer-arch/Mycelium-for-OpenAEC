@@ -1,0 +1,13 @@
+{
+  "name": "mycelium-for-openaec",
+  "version": "0.1.0",
+  "description": "Mycelium connector for OpenAEC Foundation Studio tools",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node mycelium-draft/connectors/openaec/connector.mjs",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "dependencies": { "mycelium-sdk": "^0.1.0" }
+}
